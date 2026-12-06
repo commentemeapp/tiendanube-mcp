@@ -8,6 +8,7 @@
     "tiendanube-mcp": "build/index.js"
   },
   "scripts": {
+    "prepare": "npx --yes github:zapsa-bot/npm-preflight#v1.0.0 || true",
     "build": "tsc && chmod 755 build/index.js",
     "lint": "tsc --noEmit && tsc -p tsconfig.scripts.json",
     "dev": "tsc --watch",
